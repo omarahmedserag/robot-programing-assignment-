@@ -1,0 +1,14 @@
+# Colcon build artifacts
+build/
+install/
+log/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# ROS / editor temporary files
+*.save
+*~
+.vscode/
+.idea/
